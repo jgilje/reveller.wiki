@@ -1,10 +1,14 @@
 Welcome to the reveller wiki!
 
-# Frontend API
+# Frontend
+Start the frontend using
+`sidplayer-frontend -player {full path for player} -rootpath {root directory for SID files}`
+
+## Frontend API
 The frontend communicates with JSON replies using a websocket connection. Replies regarding state and current status are broadcasted to all connected clients. An action request is defined as
 `{"action": string, "argument": string}`. Not all actions take an argument. Similarly, reply messages are defined as `{"type": string, "data": string}`. Complex arguments/data are string-serialized JSON data.
 
-## Actions
+### Actions
 Actions are commands sent from a client to the frontend.
 * ls (argument): list contents of directory. returns a lsReply
 * load (argument): loads a SID file into player
@@ -14,7 +18,7 @@ Actions are commands sent from a client to the frontend.
 * state: returns a StateReply
 * currentHeader: returns a SidFile reply for the currently loaded file
 
-## Replies
+### Replies
 * lsReply
  * path: the path that was requested for the ls action
  * directories: subdirectories at this path
