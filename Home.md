@@ -2,6 +2,7 @@ Welcome to the reveller wiki!
 
 # Frontend
 Start the frontend using
+
 `sidplayer-frontend -player {full path for player} -rootpath {root directory for SID files}`
 
 ## Frontend API
