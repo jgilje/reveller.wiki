@@ -18,6 +18,7 @@ Actions are commands sent from a client to the frontend.
 * play: start playback
 * state: returns a StateReply
 * currentHeader: returns a SidFile reply for the currently loaded file
+* search: returns search results
 
 ### Replies
 * lsReply
