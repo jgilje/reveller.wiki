@@ -22,35 +22,35 @@ Actions are commands sent from a client to the frontend.
 
 ### Replies
 * lsReply
- * path: the path that was requested for the ls action
- * directories: subdirectories at this path
- * sidfiles: SID files at this path
+  * path: the path that was requested for the ls action
+  * directories: subdirectories at this path
+  * sidfiles: SID files at this path
 * StateReply
- * file: currently loaded SID file
- * state: play or stop
- * song: currently selected subsong
+  * file: currently loaded SID file
+  * state: play or stop
+  * song: currently selected subsong
 * SidFile: This reply contains the SID header. Read http://cpansearch.perl.org/src/LALA/Audio-SID-3.11/SID_file_format.txt for a detailed description.
- * Type: PSID (PlaySID) or RSID (RealSid)
- * Version
- * DataOffset
- * LoadAddress
- * InitAddress
- * PlayAddress
- * Songs
- * StartSong
- * Speed (array of size 32), values is either "0" or "1"
- * Name (max size 32)
- * Author (max size 32)
- * Released (max size 32)
- * Flags (type SidFlags)
- * StartPage uint8
- * PageLength uint8
- * Hz
+  * Type: PSID (PlaySID) or RSID (RealSid)
+  * Version
+  * DataOffset
+  * LoadAddress
+  * InitAddress
+  * PlayAddress
+  * Songs
+  * StartSong
+  * Speed (array of size 32), values is either "0" or "1"
+  * Name (max size 32)
+  * Author (max size 32)
+  * Released (max size 32)
+  * Flags (type SidFlags)
+  * StartPage uint8
+  * PageLength uint8
+  * Hz
 * SidFlags: For details, refer to the SID header spec.
- * InternalPlayer bool
- * ComputePlayer  bool
- * C64Compatible  bool
- * PlaySIDSamples bool
- * BASIC_ROM      bool
- * Speed    string
- * SIDModel string
+  * InternalPlayer bool
+  * ComputePlayer  bool
+  * C64Compatible  bool
+  * PlaySIDSamples bool
+  * BASIC_ROM      bool
+  * Speed    string
+  * SIDModel string
